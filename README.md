@@ -32,7 +32,7 @@ The booking form customers fill in:
 
 ![Booking form](screenshots/form.png)
 
-Google Spreadsheet : 
+Bookings saved in Google Sheets:
 
-(screenshots\sheet.png)
+![Google Sheet](<screenshots/Screenshot 2026-12-23 074841.png>)
 
