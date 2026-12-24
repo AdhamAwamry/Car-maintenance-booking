@@ -31,3 +31,8 @@ The workflow in n8n:
 The booking form customers fill in:
 
 ![Booking form](screenshots/form.png)
+
+Google Spreadsheet : 
+
+(screenshots\sheet.png)
+
